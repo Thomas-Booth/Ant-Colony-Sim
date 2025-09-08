@@ -1,8 +1,9 @@
 # Ant Colony Simulation
 
 A real-time ant colony simulation written in C using OpenGL and GLFW, demonstrating emergent swarm behavior through pheromone-based pathfinding.
-
-Demo video/GIF showing ants finding food and creating trails would go here
+<div align="center">
+  <img src="/ant_colony_demo.gif" width="250" height="250"/>
+</div>
 
 ## Features
 
