@@ -44,7 +44,7 @@ This simulation models several key aspects of real ant colony behavior:
 
 ### Manual Compilation 
 ```bash 
-gcc -o ant_colony main.c -lglfw -lGL -lm
+gcc -g ant_sim.c -o ant_sim.exe -lglfw3 -lopengl32 -lgdi32 -luser32 -lkernel32 -lm   
 ```
 
 
@@ -52,7 +52,7 @@ gcc -o ant_colony main.c -lglfw -lGL -lm
 
 ### Running the Simulation 
 ```bash
-./ant_colony
+./ant_colony.exe
 ```
 
 ### Controls:
@@ -64,7 +64,7 @@ gcc -o ant_colony main.c -lglfw -lGL -lm
 ```c
 #define ANT_COUNT 1000                  // Maximum number of ants
 #define PHEROMONE_STRENGTH 10.0f        // Strength of pheromone deposits
-#define PHEROMONE_DECAY 0.995f          // Pheromone evaporation rate
+#define DECAY_RATE 0.995f          // Pheromone evaporation rate
 #define VIEW_DIST 15.0f                 // How far ants can sense pheromones
 #define RANDOMNESS_FACTOR 0.3f          // Amount of random movement 
 ```
@@ -91,8 +91,8 @@ gcc -o ant_colony main.c -lglfw -lGL -lm
 ### Movement Algorithm
 1. Sample pheromone concentrations in 7 directions around the ants set view-cone/line of sight (this covers 180degrees)
 2. Calculate movement probabilities based on:
-- Pheromone strength
-- Random exploration factor
+    - Pheromone strength
+    - Random exploration factor
 3. Use probabilistic selection to choose direction
 4. Add individual random variation to prevent synchronization
 
