@@ -44,7 +44,7 @@ This simulation models several key aspects of real ant colony behavior:
 
 ### Manual Compilation 
 ```bash 
-gcc -g ant_sim.c -o ant_sim.exe -lglfw3 -lopengl32 -lgdi32 -luser32 -lkernel32 -lm   
+gcc -g ant_sim.c -o ant_sim.exe -lglfw3 -lopengl32  
 ```
 
 
